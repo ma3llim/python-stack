@@ -1,8 +1,8 @@
 from fastapi import Depends, APIRouter, HTTPException
 from sqlmodel import Session, select
-from src.database import get_session
-from src.models.user import User, UserCreate, UserRead
-from src.middleware.auth import verify_api_key
+from database import get_session
+from models.user import User, UserCreate, UserRead
+from middleware.auth import verify_api_key
 
 router = APIRouter(prefix="/api/v1/users", tags=["users"])
 

@@ -1,5 +1,5 @@
 from fastapi import Header, HTTPException
-from src.config.config import settings
+from config.config import settings
 
 def verify_api_key(x_api_key: str = Header()):
     """Verify the API key from the request header."""

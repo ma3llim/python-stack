@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlmodel import Session, select
-from src.database import get_session
-from src.models.book import Book, BookCreate, BookRead, BookUpdate
-from src.middleware.auth import verify_api_key
+from database import get_session
+from models.book import Book, BookCreate, BookRead, BookUpdate
+from middleware.auth import verify_api_key
 from typing import Optional
 
 router = APIRouter(prefix="/api/v1/books", tags=["books"])
