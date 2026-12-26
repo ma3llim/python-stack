@@ -1,10 +1,7 @@
 from sqlmodel import SQLModel, create_engine, Session
+from .config.config import settings
 
-# Create a SQLite database engine
-DATABASE_URL = "sqlite:///books.db"
-
-engine = create_engine(DATABASE_URL, echo=True)
-
+engine = create_engine(settings.DATABASE_URL, echo=True)
 
 def create_tables():
     """Create the database engine and initialize the database."""
