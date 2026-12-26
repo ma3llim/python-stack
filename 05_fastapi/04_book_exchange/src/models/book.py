@@ -32,6 +32,12 @@ class BookRead(SQLModel):
     is_sold: bool
     user_id: int
 
+class BookUpdate(SQLModel):
+    title: Optional[str] = None
+    author: Optional[str] = None
+    price: Optional[float] = None
+    is_sold: Optional[bool] = None
+
 
 # Avoid Circular import
 from .user import User
